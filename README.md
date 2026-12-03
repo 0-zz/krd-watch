@@ -10,7 +10,6 @@
 [![Telegram](https://img.shields.io/badge/Telegram-xKrdwatch-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xKrdwatch)
 
 [![Latest release](https://img.shields.io/github/v/release/0-zz/krd-watch?style=flat-square&label=version&color=111111)](https://github.com/0-zz/krd-watch/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/0-zz/krd-watch/total?style=flat-square&color=111111)](https://github.com/0-zz/krd-watch/releases)
 [![Website](https://img.shields.io/badge/website-krd.watch-111111?style=flat-square)](https://krd.watch)
 
 <br>
